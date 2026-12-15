@@ -293,6 +293,7 @@ update public.artikel set gambar_url = 'https://wcftlyslgkyqhmdbijfu.supabase.co
 where gambar_url like 'assets/images/nutrisight/%';
 
 update public.ebook set
+  jumlah_halaman = 6,
   cover_url = 'https://wcftlyslgkyqhmdbijfu.supabase.co/storage/v1/object/public/ebook/ebook_cover.jpg',
   file_url = 'https://wcftlyslgkyqhmdbijfu.supabase.co/storage/v1/object/public/ebook/panduan-makan-sehat-kantin-its.pdf'
 where id = 1;
